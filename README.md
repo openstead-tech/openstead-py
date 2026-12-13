@@ -81,3 +81,7 @@ make stop-infra      # stop it
 make clean           # delete test and cache files
 make help            # list every target
 ```
+
+## Openstead Studio
+
+See the [Openstead Studio setup guide](openstead/README.md) for local Studio configuration.
